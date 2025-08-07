@@ -1,0 +1,27 @@
+{
+  "id": "did:web:nthock.github.io",
+  "verificationMethod": [
+    {
+      "type": "Bls12381G2Key2020",
+      "id": "did:web:nthock.github.io#keys-1",
+      "controller": "did:web:nthock.github.io",
+      "publicKeyBase58": "qm6pfNxWXuUi9CKj1ss15cuCEJBcFU53LjhxAtTc2f9yXTK8VtkScLmsXtpbxxjhAGAXodBd8nZP2198qPtwo4X4qnLG4YdJZhdngUpE317DrFJ3C4VMVje1g9Kop1cTuPZ"
+    }
+  ],
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/bls12381-2020/v1"
+  ],
+  "authentication": [
+    "did:web:nthock.github.io#keys-1"
+  ],
+  "assertionMethod": [
+    "did:web:nthock.github.io#keys-1"
+  ],
+  "capabilityInvocation": [
+    "did:web:nthock.github.io#keys-1"
+  ],
+  "capabilityDelegation": [
+    "did:web:nthock.github.io#keys-1"
+  ]
+}
